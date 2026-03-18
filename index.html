@@ -1,1 +1,50 @@
-よこやま
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+
+export default function ProfileSite() {
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-gray-900 to-gray-700 text-white p-6">
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8 }}
+        className="max-w-3xl mx-auto text-center"
+      >
+        <h1 className="text-4xl font-bold mb-4">横山 翔紀</h1>
+        <p className="text-lg text-gray-300 mb-8">Welcome to my profile</p>
+
+        <Card className="bg-white/10 backdrop-blur-xl border-none shadow-xl rounded-2xl mb-6">
+          <CardContent className="p-6">
+            <h2 className="text-2xl font-semibold mb-2">About Me</h2>
+            <p className="text-gray-200">
+              こんにちは！横山翔紀です。高校生で、英語や勉強、スポーツなどに興味があります。
+              新しいことに挑戦するのが好きです。
+            </p>
+          </CardContent>
+        </Card>
+
+        <Card className="bg-white/10 backdrop-blur-xl border-none shadow-xl rounded-2xl mb-6">
+          <CardContent className="p-6">
+            <h2 className="text-2xl font-semibold mb-2">Skills</h2>
+            <ul className="text-gray-200 space-y-1">
+              <li>・英語学習</li>
+              <li>・コミュニケーション</li>
+              <li>・チャレンジ精神</li>
+            </ul>
+          </CardContent>
+        </Card>
+
+        <Card className="bg-white/10 backdrop-blur-xl border-none shadow-xl rounded-2xl mb-6">
+          <CardContent className="p-6">
+            <h2 className="text-2xl font-semibold mb-2">Contact</h2>
+            <p className="text-gray-200">SNSやメールは今後追加予定です。</p>
+          </CardContent>
+        </Card>
+
+        <Button className="mt-4 rounded-2xl">Follow Me</Button>
+      </motion.div>
+    </div>
+  );
+}
+
